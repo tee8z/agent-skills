@@ -11,7 +11,7 @@ Write `lines.txt` with one line per clip, usually one per scene:
 - Aim for about 2.5 words per second: roughly 15 words for six seconds of footage.
 - Default to a calm, clear, slightly documentary tone. Follow the user's preferred
   voice or style, including a nature-documentary voice when requested.
-- Use plain words and spell out terms TTS would misread: “L N D” or “v two”.
+- Use plain words and spell out terms TTS would misread: “S Q L” or “v two”.
 
 [`setup-piper.sh`](../scripts/setup-piper.sh) installs Piper TTS and voices in
 `~/.cache/walkthrough-video/` and prints their paths. Run it once:
