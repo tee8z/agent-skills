@@ -14,10 +14,10 @@ record({
   playwrightFrom: '/path/to/repo',          // where playwright is installed
   logRequests: r => r.method() !== 'GET',  // network evidence of side effects
 }, async ({ page, mark, hold, type, glide }) => {
-  await page.goto('/settings/billing');
-  await page.getByText('Revenue share').waitFor();
+  await page.goto('/settings/notifications');
+  await page.getByText('Digest frequency').waitFor();
   mark('settings-open'); await hold(2500);
-  await type(page.getByLabel('Percentage'), '12.5');
+  await type(page.getByLabel('Batch window (minutes)'), '15');
   mark('typed'); await hold(1000);
   await glide(page.getByRole('button', { name: 'Save' }), { click: true });
   await page.getByText('Saved').waitFor();
