@@ -1,6 +1,6 @@
 # Agent skills
 
-Reusable skills for Claude Code, Codex, and [Order Up](https://github.com/tee8z/order-up) agents. Each skill lives in its own
+Reusable skills for Claude Code, Codex, Antigravity, OpenCode, and [Order Up](https://github.com/tee8z/order-up) agents. Each skill lives in its own
 `skills/<name>/` directory, so new skills can be added without changing the
 installation commands.
 
@@ -14,16 +14,16 @@ List the available skills:
 npx skills add tee8z/agent-skills --list
 ```
 
-Install all skills globally for Codex and Claude Code:
+Install all skills globally for Codex, Claude Code, Antigravity, and OpenCode:
 
 ```sh
-npx skills add tee8z/agent-skills --global --skill '*' --agent codex --agent claude-code --yes
+npx skills add tee8z/agent-skills --global --skill '*' --agent codex --agent claude-code --agent antigravity-cli --agent opencode --yes
 ```
 
-Install one skill globally for Codex and Claude Code:
+Install one skill globally for Codex, Claude Code, Antigravity, and OpenCode:
 
 ```sh
-npx skills add tee8z/agent-skills --global --skill walkthrough-video --agent codex --agent claude-code --yes
+npx skills add tee8z/agent-skills --global --skill ui-ux-pro-max --agent codex --agent claude-code --agent antigravity-cli --agent opencode --yes
 ```
 
 Omit `--global` to install into the current project, or omit the `--agent`
@@ -44,6 +44,7 @@ options to choose agents interactively. To inspect a local checkout, run
 | [`rust-crap-score`](skills/rust-crap-score/SKILL.md) | Measure Rust CRAP scores from coverage and complexity, then identify meaningful tests and simplifications. |
 | [`security-audit`](skills/security-audit/SKILL.md) | Audit a codebase for security vulnerabilities and report verified, machine-readable findings. Vendored from [Cloudflare](skills/security-audit/UPSTREAM.md). |
 | [`ste-system-docs`](skills/ste-system-docs/SKILL.md) | Write clear technical documentation, runbooks, and troubleshooting guides using STE-informed prose and faithful visuals. |
+| [`ui-ux-pro-max`](skills/ui-ux-pro-max/SKILL.md) | Design, review, and refine UI/UX systems, tokens, accessibility, and interactions with a local searchable catalog and custom-CSS guidance. Vendored from [Next Level Builder](skills/ui-ux-pro-max/UPSTREAM.md). |
 | [`via-integrations`](skills/via-integrations/SKILL.md) | Access Linear issues and projects through the configured [`via`](https://github.com/tee8z/via) CLI. |
 | [`walkthrough-video`](skills/walkthrough-video/SKILL.md) | Record and narrate a working application walkthrough for a PR, branch, or commit range. |
 | [`cli-demo-video`](skills/cli-demo-video/SKILL.md) | Record a short, polished terminal demo of a CLI flow with VHS, an eased zoom, and optional original music. |
@@ -62,7 +63,8 @@ Some skills call external CLI tools when used:
 - `walkthrough-video` and `cli-demo-video`: `vhs`, `ffmpeg`, `ttyd`, `chromium`, `piper-tts` (via `PIPER`), and Playwright browsers (via `PLAYWRIGHT_BROWSERS_PATH`).
 - `rust-crap-score`: `lcov`, `cargo-llvm-cov`, and `knots` 1.16.0.
 - `rust-backend-engineering`: `cargo-machete` (optional dependency cleanup).
+- `ui-ux-pro-max`: `python3` (standard library only; pairs optionally with the `lukew` MCP server at `https://www.lukew.com/mcp`).
 
 ## License
 
-MIT — see [LICENSE](LICENSE). `skills/security-audit` is vendored from Cloudflare under its own MIT [LICENSE](skills/security-audit/LICENSE) (see [UPSTREAM.md](skills/security-audit/UPSTREAM.md)).
+MIT — see [LICENSE](LICENSE). `skills/security-audit` is vendored from Cloudflare under its own MIT [LICENSE](skills/security-audit/LICENSE) (see [UPSTREAM.md](skills/security-audit/UPSTREAM.md)), and `skills/ui-ux-pro-max` is vendored from Next Level Builder under its own MIT [LICENSE](skills/ui-ux-pro-max/LICENSE) (see [UPSTREAM.md](skills/ui-ux-pro-max/UPSTREAM.md)).
