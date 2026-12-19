@@ -39,6 +39,7 @@ options to choose agents interactively. To inspect a local checkout, run
 | [`upstream-fork-sync`](skills/upstream-fork-sync/SKILL.md) | Bring upstream releases into a fork through merge-commit sync PRs, then restack open PRs. |
 | [`github-stacked-prs`](skills/github-stacked-prs/SKILL.md) | Create and maintain dependent GitHub PR stacks with reviewable layers and verified remote state. |
 | [`pr-review`](skills/pr-review/SKILL.md) | Manage draft, automated review, and human review readiness for PRs. |
+| [`mine-eval-candidates`](skills/mine-eval-candidates/SKILL.md) | Mine merged pull requests and Order Up/Paseo agent traces into a ranked candidate pool for pinned-SHA eval and benchmark authoring. |
 | [`dependency-updates`](skills/dependency-updates/SKILL.md) | Decide when to merge Dependabot PRs, enforce it in `dependabot.yml`, and recommend which open PRs are ready. |
 | [`rust-backend-engineering`](skills/rust-backend-engineering/SKILL.md) | Build Rust backend services, libraries, and CLIs with consistent types, error handling, persistence, concurrency, and tests. |
 | [`rust-crap-score`](skills/rust-crap-score/SKILL.md) | Measure Rust CRAP scores from coverage and complexity, then identify meaningful tests and simplifications. |
