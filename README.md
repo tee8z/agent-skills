@@ -42,6 +42,7 @@ options to choose agents interactively. To inspect a local checkout, run
 | [`mine-eval-candidates`](skills/mine-eval-candidates/SKILL.md) | Mine merged pull requests and Order Up/Paseo agent traces into a ranked candidate pool for pinned-SHA eval and benchmark authoring. |
 | [`dependency-updates`](skills/dependency-updates/SKILL.md) | Decide when to merge Dependabot PRs, enforce it in `dependabot.yml`, and recommend which open PRs are ready. |
 | [`rust-backend-engineering`](skills/rust-backend-engineering/SKILL.md) | Build Rust backend services, libraries, and CLIs with consistent types, error handling, persistence, concurrency, and tests. |
+| [`capability-boundaries`](skills/capability-boundaries/SKILL.md) | Isolate non-deterministic and I/O side effects behind narrow injectable capability boundaries (`Live R -> Test R`) across Rust, TypeScript, Python, and Go. |
 | [`rust-crap-score`](skills/rust-crap-score/SKILL.md) | Measure Rust CRAP scores from coverage and complexity, then identify meaningful tests and simplifications. |
 | [`security-audit`](skills/security-audit/SKILL.md) | Audit a codebase for security vulnerabilities and report verified, machine-readable findings. Vendored from [Cloudflare](skills/security-audit/UPSTREAM.md). |
 | [`ste-system-docs`](skills/ste-system-docs/SKILL.md) | Write clear technical documentation, runbooks, and troubleshooting guides using STE-informed prose and faithful visuals. |
